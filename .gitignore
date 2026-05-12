@@ -3,42 +3,42 @@ __pycache__/
 *$py.class
 *.so
 .Python
-env/
-venv/
 ENV/
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+# (not using virtualenv in this workflow)
+# Distribution / build
 build/
-develop-eggs/
 dist/
-downloads/
-eggs/
-.eggs/
-lib/
-lib64/
-parts/
-sdist/
-var/
-wheels/
 *.egg-info/
-.installed.cfg
-*.egg
-.env
-.DS_Store
-*.db
-*.sqlite
-*.sqlite3
+
+# Pytest / coverage
 .pytest_cache/
 .coverage
 htmlcov/
-node_modules/
-dist/
-build/
-.venv
-# Analysis and generated docs (optional to keep in repo for submission)
+
+# IDEs and editors
+.vscode/
+.idea/
+
+# Environment files
+.env
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+test.db
+
+# Generated analysis files
 ANALYSIS_AND_DESIGN.docx
 ANALYSIS_AND_DESIGN.pdf
 ANALYSIS_AND_DESIGN.md
 
-# Local git/IDE/runtime files
-.vscode/
-.env
+# Misc
+.DS_Store
 *.pyc
