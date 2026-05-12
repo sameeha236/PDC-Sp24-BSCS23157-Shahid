@@ -33,3 +33,12 @@ node_modules/
 dist/
 build/
 .venv
+# Analysis and generated docs (optional to keep in repo for submission)
+ANALYSIS_AND_DESIGN.docx
+ANALYSIS_AND_DESIGN.pdf
+ANALYSIS_AND_DESIGN.md
+
+# Local git/IDE/runtime files
+.vscode/
+.env
+*.pyc
